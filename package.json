@@ -4,7 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo Test placeholder",
+    "start": "node index.js",
+    "build": "echo Build step placeholder",
+    "lint": "echo Lint placeholder"
   },
   "keywords": [],
   "type": "commonjs"
